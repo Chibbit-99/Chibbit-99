@@ -55,6 +55,7 @@ console.log("Welcome to my profile! 👋");
 
 <!-- Animated Wave Divider -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" width="30"/> Fun Facts About Me<div align="center">
 <table><tr><td align="center" width="33%"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png" width="50"/><br/><b>🍵 Tea > Coffee</b><br/><sub>I don't like coffee—tea wins every time</sub></td>
 <td align="center" width="33%"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Night%20with%20Stars.png" width="50"/><br/><b>🌙 Night Owl</b><br/><sub>Best vibecoding happens in the dead of night</sub></td>
@@ -66,6 +67,7 @@ console.log("Welcome to my profile! 👋");
 </div>
 <!-- Divider -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30"/> Featured Builds & Experiments<div align="center">
 <!-- Pinned Project Cards -->
 <a href="https://github.com/Chibbit-99/Symus-Study">
@@ -76,72 +78,72 @@ console.log("Welcome to my profile! 👋");
 <details open><summary><b>🛠️ Helpful Projects (Things That Actually Solve Problems)</b></summary>
 <br/>
 <table><tr><td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> [Symus-Study](https://github.com/Chibbit-99/Symus-Study)<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="16"/> A browser-only **AI study workspace** with smart PDF text-layer gap-checking, Tesseract OCR, streaming notes, flashcards, practice questions, and timed exams.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> <a href="https://github.com/Chibbit-99/Symus-Study">Symus-Study</a><img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="16"/> A browser-only <strong>AI study workspace</strong> with smart PDF text-layer gap-checking, Tesseract OCR, streaming notes, flashcards, practice questions, and timed exams.</h3>
 
-**Stack:** `JavaScript` · `Cloudflare Workers` · `ARCH.js`
+<strong>Stack:</strong> <code>JavaScript</code> · <code>Cloudflare Workers</code> · <code>ARCH.js</code>
 <img src="https://img.shields.io/badge/🤖_AI_+_OCR-blueviolet?style=flat-square"/> <img src="https://img.shields.io/badge/🟢_Live_Demo-success?style=flat-square"/>
 
-**[→ Launch App](https://chibbit-99.github.io/Symus-Study/)**
+<strong><a href="https://chibbit-99.github.io/Symus-Study/">→ Launch App</a></strong>
 </td>
 <td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> [Symind](https://github.com/Chibbit-99/Symind)<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="16"/> A free, self-hosted **AI study agent** built to organize study material and help you learn faster.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> <a href="https://github.com/Chibbit-99/Symind">Symind</a><img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="16"/> A free, self-hosted <strong>AI study agent</strong> built to organize study material and help you learn faster.</h3>
 
-**Stack:** `TypeScript` · `GPL-3.0`
+<strong>Stack:</strong> <code>TypeScript</code> · <code>GPL-3.0</code>
 <img src="https://img.shields.io/badge/🧠_Study_Agent-7c3aed?style=flat-square"/> <img src="https://img.shields.io/badge/🔓_Open_Source-blue?style=flat-square"/>
 
-**[→ View Repo](https://github.com/Chibbit-99/Symind)**
+<strong><a href="https://github.com/Chibbit-99/Symind">→ View Repo</a></strong>
 </td></tr>
 <tr><td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> [Better-Google-Docs-Tabs](https://github.com/Chibbit-99/Better-Google-Docs-Tabs)<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="16"/> A **Chrome extension** that tames massive Google Docs with way too many document tabs.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> <a href="https://github.com/Chibbit-99/Better-Google-Docs-Tabs">Better-Google-Docs-Tabs</a><img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="16"/> A <strong>Chrome extension</strong> that tames massive Google Docs with way too many document tabs.</h3>
 
-**Stack:** `JavaScript` · `Chrome Extension API`
+<strong>Stack:</strong> <code>JavaScript</code> · <code>Chrome Extension API</code>
 <img src="https://img.shields.io/badge/🧩_Extension-orange?style=flat-square"/> <img src="https://img.shields.io/badge/⚡_Productivity-success?style=flat-square"/>
 
-**[→ View Repo](https://github.com/Chibbit-99/Better-Google-Docs-Tabs)**
+<strong><a href="https://github.com/Chibbit-99/Better-Google-Docs-Tabs">→ View Repo</a></strong>
 </td>
 <td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> [MEGADOC](https://github.com/Chibbit-99/MEGADOC) & [Symath](https://github.com/Chibbit-99/Symath)<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="16"/> Tools for merging 15 billion scattered notes into one document, interactive math practice, and **[Study Desk](https://github.com/Chibbit-99/jap-vocab-year-8)** for vocab decks.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Green%20Circle.png" width="15"/> <a href="https://github.com/Chibbit-99/MEGADOC">MEGADOC</a> & <a href="https://github.com/Chibbit-99/Symath">Symath</a><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="16"/> Tools for merging 15 billion scattered notes into one document, interactive math practice, and <strong><a href="https://github.com/Chibbit-99/jap-vocab-year-8">Study Desk</a></strong> for vocab decks.</h3>
 
-**Stack:** `JavaScript` · `HTML` · `CSS`
+<strong>Stack:</strong> <code>JavaScript</code> · <code>HTML</code> · <code>CSS</code>
 <img src="https://img.shields.io/badge/📚_Study_Suite-blueviolet?style=flat-square"/> <img src="https://img.shields.io/badge/🛠️_Web_Tools-blue?style=flat-square"/>
 
-**[→ Explore MEGADOC](https://github.com/Chibbit-99/MEGADOC)**
+<strong><a href="https://github.com/Chibbit-99/MEGADOC">→ Explore MEGADOC</a></strong>
 </td></tr>
 </table>
 </details>
 <details open><summary><b>🧪 Questionable Experiments (Built Purely Because I Could)</b></summary>
 <br/>
 <table><tr><td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> [arch.js](https://github.com/Chibbit-99/arch.js)<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="16"/> A lightweight **browser runtime** that resolves NPM packages, handles CommonJS/ESM, and bundles dependencies directly in the browser—zero build step required.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> <a href="https://github.com/Chibbit-99/arch.js">arch.js</a><img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="16"/> A lightweight <strong>browser runtime</strong> that resolves NPM packages, handles CommonJS/ESM, and bundles dependencies directly in the browser—zero build step required.</h3>
 
-**Stack:** `JavaScript` · `NPM Registry` · `GitHub Actions`
+<strong>Stack:</strong> <code>JavaScript</code> · <code>NPM Registry</code> · <code>GitHub Actions</code>
 <img src="https://img.shields.io/badge/⚙️_Runtime-F85D7F?style=flat-square"/> <img src="https://img.shields.io/badge/📦_Zero_Build-blueviolet?style=flat-square"/>
 
-**[→ View Docs](https://chibbit-99.github.io/arch.js/docs/)**
+<strong><a href="https://chibbit-99.github.io/arch.js/docs/">→ View Docs</a></strong>
 </td>
 <td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> [Fully-Vibecoded-LLM](https://github.com/Chibbit-99/Fully-Vibecoded-LLM)<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="16"/> An experiment pushing **pure vibecoding** to its limits to see how well AI alone can architect and code a language model in Python.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> <a href="https://github.com/Chibbit-99/Fully-Vibecoded-LLM">Fully-Vibecoded-LLM</a><img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="16"/> An experiment pushing <strong>pure vibecoding</strong> to its limits to see how well AI alone can architect and code a language model in Python.</h3>
 
-**Stack:** `Python` · `AI / ML`
+<strong>Stack:</strong> <code>Python</code> · <code>AI / ML</code>
 <img src="https://img.shields.io/badge/🤖_Vibecoded-ff69b4?style=flat-square"/> <img src="https://img.shields.io/badge/🧪_Experiment-yellow?style=flat-square"/>
 
-**[→ View Repo](https://github.com/Chibbit-99/Fully-Vibecoded-LLM)**
+<strong><a href="https://github.com/Chibbit-99/Fully-Vibecoded-LLM">→ View Repo</a></strong>
 </td></tr>
 <tr><td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> [impossible-catchpa](https://github.com/Chibbit-99/impossible-catchpa) & [Hacks](https://github.com/Chibbit-99/Hacks)<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="16"/> A deliberately evil CAPTCHA puzzle alongside harmless browser automation scripts (including a Cookie Clicker gameplay automator).
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> <a href="https://github.com/Chibbit-99/impossible-catchpa">impossible-catchpa</a> & <a href="https://github.com/Chibbit-99/Hacks">Hacks</a><img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="16"/> A deliberately evil CAPTCHA puzzle alongside harmless browser automation scripts (including a Cookie Clicker gameplay automator).</h3>
 
-**Stack:** `HTML` · `JavaScript` · `Python`
+<strong>Stack:</strong> <code>HTML</code> · <code>JavaScript</code> · <code>Python</code>
 <img src="https://img.shields.io/badge/🎮_Chaos_Mode-red?style=flat-square"/> <img src="https://img.shields.io/badge/🍪_Auto_Clicker-yellow?style=flat-square"/>
 
-**[→ View CAPTCHA](https://github.com/Chibbit-99/impossible-catchpa)**
+<strong><a href="https://github.com/Chibbit-99/impossible-catchpa">→ View CAPTCHA</a></strong>
 </td>
 <td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> [physics-sandbox](https://github.com/Chibbit-99/physics-sandbox) & [Symul-Browser](https://github.com/Chibbit-99/Symul-Browser)<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="16"/> A custom 2D stick-figure physics sandbox, web bundlers (**[Website-Compiler-2.0](https://github.com/Chibbit-99/Website-Compiler-2.0)**), and experimental browser UIs.
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="15"/> <a href="https://github.com/Chibbit-99/physics-sandbox">physics-sandbox</a> & <a href="https://github.com/Chibbit-99/Symul-Browser">Symul-Browser</a><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="16"/> A custom 2D stick-figure physics sandbox, web bundlers (<strong><a href="https://github.com/Chibbit-99/Website-Compiler-2.0">Website-Compiler-2.0</a></strong>), and experimental browser UIs.</h3>
 
-**Stack:** `HTML` · `JavaScript` · `Canvas`
+<strong>Stack:</strong> <code>HTML</code> · <code>JavaScript</code> · <code>Canvas</code>
 <img src="https://img.shields.io/badge/🕹️_2D_Physics-blueviolet?style=flat-square"/> <img src="https://img.shields.io/badge/🌐_Custom_UI-blue?style=flat-square"/>
 
-**[→ View Sandbox](https://github.com/Chibbit-99/physics-sandbox)**
+<strong><a href="https://github.com/Chibbit-99/physics-sandbox">→ View Sandbox</a></strong>
 </td></tr>
 </table>
 </details>
