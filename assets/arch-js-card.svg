@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="116" viewBox="0 0 480 116" role="img" aria-labelledby="title desc">
+  <title id="title">arch.js</title>
+  <desc id="desc">Zero-build browser runtime. Resolve npm packages and run CommonJS or ESM.</desc>
+  <rect x="1" y="1" width="478" height="114" rx="15" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <rect x="20" y="22" width="46" height="46" rx="10" fill="#21262D"/>
+  <g transform="translate(28 30)" fill="none" stroke="#FDA4AF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 7-7 8 7 8m8-16 7 8-7 8m-2-19-4 22"/></g>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="82" y="45" font-size="24" font-weight="700" fill="#FDA4AF">arch.js</text>
+    <text x="82" y="70" font-size="16" fill="#F0F6FC">Zero-build browser runtime</text>
+    <text x="82" y="93" font-size="13" fill="#B8C3D1">Resolve npm packages and run CommonJS or ESM</text>
+  </g>
+</svg>

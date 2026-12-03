@@ -91,10 +91,10 @@ console.log("Welcome to my profile! 👋");
 <div align="center">
 <!-- Pinned Project Cards -->
 <a href="https://github.com/Chibbit-99/Symus-Study">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chibbit-99&amp;repo=Symus-Study&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=F85D7F&amp;icon_color=F8D866&amp;text_color=E0E7FF&amp;border_radius=15&amp;description_lines_count=3" width="49%" />
+  <img src="./assets/symus-study-card.svg" width="49%" alt="Symus Study: Browser-only study workspace" />
 </a>
 <a href="https://github.com/Chibbit-99/arch.js">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chibbit-99&amp;repo=arch.js&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=F85D7F&amp;icon_color=F8D866&amp;text_color=E0E7FF&amp;border_radius=15&amp;description_lines_count=3" width="49%" />
+  <img src="./assets/arch-js-card.svg" width="49%" alt="arch.js: Zero-build browser runtime" />
 </a>
 </div>
 

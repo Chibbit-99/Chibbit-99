@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="116" viewBox="0 0 480 116" role="img" aria-labelledby="title desc">
+  <title id="title">Symus Study</title>
+  <desc id="desc">Browser-only study workspace. PDF text extraction, OCR and practice tools.</desc>
+  <rect x="1" y="1" width="478" height="114" rx="15" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <rect x="20" y="22" width="46" height="46" rx="10" fill="#21262D"/>
+  <g transform="translate(28 30)" fill="none" stroke="#C4B5FD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6a4 4 0 0 1 4 4v13a4 4 0 0 0-4-4H5z M25 5h-6a4 4 0 0 0-4 4v13a4 4 0 0 1 4-4h6z"/></g>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="82" y="45" font-size="24" font-weight="700" fill="#C4B5FD">Symus Study</text>
+    <text x="82" y="70" font-size="16" fill="#F0F6FC">Browser-only study workspace</text>
+    <text x="82" y="93" font-size="13" fill="#B8C3D1">PDF text extraction, OCR and practice tools</text>
+  </g>
+</svg>
